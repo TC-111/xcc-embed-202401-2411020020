@@ -1,3 +1,0 @@
-config load "C:\Users\tiancan\Documents\ChatGPT\New project 5\STM32F407_WebEnvMonitor\firmware\WebEnvMonitor.ioc"
-project generate
-exit

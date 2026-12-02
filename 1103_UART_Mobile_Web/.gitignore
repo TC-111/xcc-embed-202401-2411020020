@@ -1,4 +1,0 @@
-host/.venv/
-**/__pycache__/
-firmware/MDK-ARM/WebEnvMonitor/Objects/
-*.pyc
